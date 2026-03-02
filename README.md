@@ -1,7 +1,6 @@
 # FastAPI Exercise – API v1 (Local)
 
-API REST construida con **FastAPI**, con versionamiento `/api/v1`, CRUD de tareas y un endpoint de **procesamiento local** (puntos extra) que genera estadísticas.
-
+API REST construida con **FastAPI**, con versionamiento `/api/v1`, CRUD de tareas y un endpoint de **procesamiento local**
 ## Tech Stack
 - Python 3.10+ (recomendado 3.11)
 - FastAPI
