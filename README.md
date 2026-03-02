@@ -73,34 +73,15 @@ pytest -q
 ```
 
 ## Evidencia (capturas)
-Crea esta carpeta y guarda las imágenes:
-```text
-docs/screenshots/
-  01-uvicorn.png
-  02-swagger.png
-  03-create-task.png
-  04-insights.png
-```
 
-Inserta las capturas aquí (reemplaza los archivos por los tuyos):
+### 1) Uvicorn corriendo:
+![Uvicorn](docs/screenshots/01-uvicorn.png)
 
-1) Uvicorn corriendo:
-![uvicorn](docs/screenshots/01-uvicorn.png)
+### 2) Swagger:
+![Swagger](docs/screenshots/02-swagger.png)
 
-2) Swagger /docs:
-![swagger](docs/screenshots/02-swagger.png)
+### 3) Crear una task (POST):
+![Create Task](docs/screenshots/03-create-task.png)
 
-3) Crear task (Swagger/Postman/curl):
-![create-task](docs/screenshots/03-create-task.png)
-
-4) Endpoint creatividad (/insights):
-![insights](docs/screenshots/04-insights.png)
-
-## GitHub (sugerencia de flujo)
-- `main`: estable
-- `feature/insights`: funcionalidad extra
-- Commits sugeridos:
-  - `feat: add tasks CRUD endpoints`
-  - `feat: add insights endpoint for task stats`
-  - `test: add basic pytest coverage`
-  - `docs: add README with local run and evidence`
+### 4) Endpoint creativo:
+![Insights](docs/screenshots/04-insights.png)
